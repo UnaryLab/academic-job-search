@@ -1,5 +1,5 @@
 #!/bin/sh
-# Unattended run of /academic-job-search (launchd com.unarylab.academic-job-search, Mon/Wed/Fri
+# Unattended run of /academic-job-search (launchd com.unarylab.academic-job-search, Wed
 # at 20:00 local time, until the date in tools/end_date). Each fire uses the API key in
 # tools/api_key; if that key is missing or fails a preflight call (for example, no credit left),
 # the fire runs on the subscription login.
